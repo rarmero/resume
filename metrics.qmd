@@ -7,11 +7,20 @@ categories: [languages, areas, sectors]
 # Education
 
 
-![](education.jpg)
+| 1996      | 2005  | 2014/15   |2017/18     |Juny-Sep 2022      | 2022/23         | 2025/26      |
+|-----------|-------|-----------|------------|-------------------|-----------------|--------------|
+|  Main     |CFGS   |  UOC      |            |                   |                 |              |
+|           |       |           | Soft Skills|                   | Scrum           | Soft Skills  |
+|  Company  |       |           | Technical  |                   | Devops          |              |
+|           |       |           | English    |                   | Web development |              |
+|  Self     |       | Mobile    |            | Soft. Engineering |                 | Devops       |
+|           |       |           |            | Data Science      |                 |              |           
+
+
 
 # Sectors
 
-Projects, invoicing, accounting, inventory, logistics, ERP, CRM, Administration, medical center, Bank, Insurance, SCADA, Industrial : Medicine, Carbon. Integrations
+Projects, invoicing, accounting, inventory, logistics, ERP, CRM, Administration, medical center, Bank, Insurance: policies,claims, SCADA, Industrial : Medicine, Carbon.
 
 # Software development areas
 
@@ -19,7 +28,7 @@ Projects, invoicing, accounting, inventory, logistics, ERP, CRM, Administration,
 |-----------|-------|
 |Host       | 1     |
 |industrial | 3     |
-|web        | 4     |
+|web        | 6     |
 |desk       | 10    |
 
 ```{mermaid}
@@ -35,21 +44,23 @@ pie title Areas
 | Language  | years |
 |-----------|-------|
 | VB         | 5    |
-| VB.Net     | 6    |
-| C#         | 7    |
+| VB.Net     | 8    |
+| C#         | 10   |
 | C++        | 2    |
-| JS         | 3    |
+| JS         | 4    |
 | Java       | 4    |
 
 
 ```{mermaid}
 pie title Languages
     "VB" : 20
-    "VB.NET" : 20
+    "VB.NET" : 24
     "C#" : 24
-    "Java" : 16
-    "JS" : 12
-    "C++" : 8
+    "Java" : 10
+    "JS" : 14
+    "C++" : 7
+    "Python" : 1
+    "Natural/Adabas" : 1
 ```
 
 # History
