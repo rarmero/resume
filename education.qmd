@@ -4,6 +4,38 @@ format: html
 categories: [scrum, softskills, software]
 ---
 
+## Mooc Helsinki (2025-2026)
+
+:::{.callout-warning title="Notice"}
+Only reading, not certificate
+:::
+
+### Cyber Security Base 2025
+https://cybersecuritybase.mooc.fi/
+
+### Mooc : Devops with Dockers
+https://courses.mooc.fi/org/uh-cs/courses/devops-with-docker
+
+
+## Skillsoft (2025 – 2026)
+
+- Outwitting your Cognitive Bias
+- DevSecOps Principles
+- Core Devops skills: agile & Devops
+- Core Devops skills: Devops principles & Practices
+- Git for Devops
+
+## Self Learning (ago. 2023 – sept. 2023)
+
+:::{.callout-warning title="Notice"}
+Only reading, not certificate
+:::
+
+- Software Engineering : design and software arquitectural patterns.
+- AWS : Amplify, AppSync, Cognito.
+- Microsoft: AZ-400 Designing and Implementing Microsoft DevOps Solutions
+
+
 ## CIFO La Violeta - Barcelona (Sept/22 - July/2023)
 
 [Course documentation](https://rarmero.github.io/appwebcifolavioleta){.external}

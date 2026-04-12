@@ -20,7 +20,8 @@ categories: [languages, areas, sectors]
 
 # Sectors
 
-Projects, invoicing, accounting, inventory, logistics, ERP, CRM, Administration, medical center, Bank, Insurance: policies,claims, SCADA, Industrial : Medicine, Carbon.
+Projects, invoicing, accounting, inventory, logistics, ERP, CRM, Administration, medical center, Bank, Insurance: policies,claims.
+Industrial : scada, Medicine, Carbon.
 
 # Software development areas
 
