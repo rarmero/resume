@@ -7,14 +7,16 @@ categories: [languages, areas, sectors]
 # Education
 
 
-|          | 1996  | 1999/2014 |  2014/15   |2017/18       | Juny-Sep 2022     | 2022/23         | 2025/06-26   | 06-2026/2027 |
-|----------|-------|-----------|------------|--------------|-----------------  |-----------------|--------------|------------- |
-| Main     |CFGS   |  UOC      |            |              |                   |                 |              |              |
-|          |       |           |            |  Soft Skills |                   | Scrum           | Soft Skills  |              |
-| Company  |       |           |            |  Technical   |                   | Devops          | API          |              |
-|          |       |           |            |  English     |                   | Web development |              |              |
-| Self     |       |           |  Mobile    |              | Soft. Engineering |                 |    Devops    |      IA      | 
-|          |       |           |            |              | Data Science      |                 |              |              |
+|          | 1996  | 1999/2014 |  2014/15   |2017/18       | Juny-Sep 2022     | 2022/23         | 2025/06-26     | 06-2026/2027 |
+|----------|-------|-----------|------------|--------------|-----------------  |-----------------|----------------|------------- |
+| Main     |CFGS   |  UOC      |            |              |                   |                 |                |              |
+|          |       |           |            |  Soft Skills |                   | Scrum           | Soft Skills    |              |
+| Company  |       |           |            |  Technical   |                   | Devops          | API            |              |
+|          |       |           |            |  English     |                   | Web development |                |              |
+| Self     |       |           |  Mobile    |              | Soft. Engineering | AWS Cloud       |    Devops      |      IA      | 
+|          |       |           |            |              |                   |                 | Cyber Security |              |
+|          |       |           |            |              |                   |                 | AWS Cloud      |              |
+|          |       |           |            |              | Data Science      |                 |                |              |
 
 
 ```{mermaid}
