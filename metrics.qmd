@@ -7,14 +7,59 @@ categories: [languages, areas, sectors]
 # Education
 
 
-| 1996      | 2005  | 2014/15   |2017/18     |Juny-Sep 2022      | 2022/23         | 2025/26      |
-|-----------|-------|-----------|------------|-------------------|-----------------|--------------|
-|  Main     |CFGS   |  UOC      |            |                   |                 |              |
-|           |       |           | Soft Skills|                   | Scrum           | Soft Skills  |
-|  Company  |       |           | Technical  |                   | Devops          |              |
-|           |       |           | English    |                   | Web development |              |
-|  Self     |       | Mobile    |            | Soft. Engineering |                 | Devops       |
-|           |       |           |            | Data Science      |                 |              |           
+|          | 1996  | 1999/2014 |  2014/15   |2017/18       | Juny-Sep 2022     | 2022/23         | 2025/06-26   | 06-2026/2027 |
+|----------|-------|-----------|------------|--------------|-----------------  |-----------------|--------------|------------- |
+| Main     |CFGS   |  UOC      |            |              |                   |                 |              |              |
+|          |       |           |            |  Soft Skills |                   | Scrum           | Soft Skills  |              |
+| Company  |       |           |            |  Technical   |                   | Devops          | API          |              |
+|          |       |           |            |  English     |                   | Web development |              |              |
+| Self     |       |           |  Mobile    |              | Soft. Engineering |                 |    Devops    |      IA      | 
+|          |       |           |            |              | Data Science      |                 |              |              |
+
+
+```{mermaid}
+%%| fig-width: 7
+%%| fig-height: 4
+%%{init: {'themeVariables': {'fontSize': '12px'}, 'flowchart': {'nodeSpacing': 20, 'rankSpacing': 30}}}%%
+flowchart LR
+    subgraph Main["🎓 Main Education"]
+        direction TB
+        M1["<b>1996</b><br/>CFGS"]
+        M2["<b>1999 – 2014</b><br/>UOC (Unfinished)"]
+        M1 --> M2
+    end
+
+    subgraph Company["🏢 Company Training"]
+        direction TB
+        C1["<b>2017 – 2018</b><br/>Soft Skills · Technical · English"]
+        C2["<b>2022 – 2023</b><br/>Scrum · DevOps · Web Development"]
+        C3["<b>06/2025 – 2026</b><br/>Soft Skills · API"]
+        C1 --> C2 --> C3
+    end
+
+    subgraph Self["💡 Self-Learning"]
+        direction TB
+        S1["<b>2014 – 2015</b><br/>Mobile Dev"]
+        S2["<b>Jun – Sep 2022</b><br/>Soft. Eng · Data Science"]
+        S3["<b>06/2025 – 2026</b><br/>DevOps"]
+        S4["<b>06/2026 – 2027</b><br/>AI"]
+        S1 --> S2 --> S3 --> S4
+    end
+
+    M2 -->|Practical Shift| S1
+    M2 -->|Career Transition| C1
+
+    classDef mainStyle fill:#e3f2fd,stroke:#1565c0,stroke-width:2px,color:#0d47a1;
+    classDef compStyle fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#1b5e20;
+    classDef selfStyle fill:#fff3e0,stroke:#ef6c00,stroke-width:2px,color:#e65100;
+
+    class M1,M2 mainStyle;
+    class C1,C2,C3 compStyle;
+    class S1,S2,S3,S4 selfStyle;
+```
+
+
+
 
 
 
